@@ -35,16 +35,3 @@ Click the link below to grab the illustration library
 [Access Here](https://ghiffarin27.notion.site/Sustainability-Themed-3D-Lego-Icon-Pack-2418a5f3b14980a1816eecf9bc2818e2?pvs=74)
 
 ---
-
-
-
-
-*Created by*
-
-**Ghiffarin Priambudi**
-
-Design meets operations. Productivity nerd.
-
-[[Instagram →](https://www.instagram.com/ghiffarin___27/)]
-
-[[LinkedIn →](https://www.linkedin.com/in/ghiffarinpriambudi/)]
