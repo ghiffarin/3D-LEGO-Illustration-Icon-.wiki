@@ -32,7 +32,7 @@ If you feel this resource is helpful and want to share it with your friends, ple
 # **Ready to Download?**
 
 Click the link below to grab the illustration library
-https://ghiffarin27.notion.site/Sustainability-Themed-3D-Lego-Icon-Pack-2418a5f3b14980a1816eecf9bc2818e2?source=copy_link
+[Access Here](https://ghiffarin27.notion.site/Sustainability-Themed-3D-Lego-Icon-Pack-2418a5f3b14980a1816eecf9bc2818e2?pvs=74)
 
 ---
 
